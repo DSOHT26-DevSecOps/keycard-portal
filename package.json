@@ -1,0 +1,20 @@
+{
+  "name": "keycard-portal",
+  "version": "1.0.0",
+  "description": "Åtkomstportal med tillfälliga nycklar – gruppprojekt DSOHT26",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DSOHT26-DevSecOps/keycard-portal.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DSOHT26-DevSecOps/keycard-portal/issues"
+  },
+  "homepage": "https://github.com/DSOHT26-DevSecOps/keycard-portal#readme"
+}
